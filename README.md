@@ -9,9 +9,28 @@ Single node with Raft storage on a volume. OpenBao 2.7.1.
 **No manual init or unseal.** OpenBao unseals itself on every start with a
 static seal key, and sets up an admin login on the first start.
 
+> [!TIP]
+> Found a problem, or have an idea for this template?
+> [Open an issue](https://github.com/runway-templates/schema/issues/new/choose) in the schema repository.
+> Issues for all templates are tracked there. Pull requests are welcome right here.
+
 ## Deploy
 
-WIP
+Deploy OpenBao with one click [from your browser](https://ui.runway.horse/deploy/templates),
+or with the Runway CLI:
+
+```sh
+runway app create --app=my-openbao --plan=free-launch
+runway app deploy template --app=my-openbao --template=openbao
+```
+
+To change an [input](#inputs), add it as `key=value` at the end of the second command.
+
+Once the app is up, this prints the connection details for your other apps:
+
+```sh
+runway app show --app=my-openbao
+```
 
 ## Inputs
 
