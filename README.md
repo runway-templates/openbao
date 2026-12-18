@@ -4,7 +4,7 @@
 secrets, issue dynamic credentials, and encrypt data. Open-source fork of
 HashiCorp Vault.
 
-Single node with Raft storage on a volume. OpenBao 2.7.1.
+Single node with Raft storage on a volume. OpenBao 2.7.4.
 
 **No manual init or unseal.** OpenBao unseals itself on every start with a
 static seal key, and sets up an admin login on the first start.
@@ -36,7 +36,7 @@ runway app show --app=my-openbao
 
 | Input | Default | Notes |
 | --- | --- | --- |
-| `image_tag` | `2.7.1` | 2.7 current, 2.6 previous line. Do not downgrade |
+| `image_tag` | `2.7.4` | 2.7 current, 2.6 previous line. Do not downgrade |
 
 ## Outputs
 
