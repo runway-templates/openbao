@@ -4,7 +4,7 @@ kind: Template
 
 metadata:
   name: openbao
-  version: 0.1.0
+  version: 0.2.0
   displayName: OpenBao
   description: |
     Secrets manager: store secrets, issue dynamic credentials, and encrypt
@@ -24,11 +24,10 @@ metadata:
 inputs:
   image_tag:
     type: string
-    default: "2.7.1"
-    enum: ["2.7.1", "2.6.4"]
+    default: "2.7.4"
+    enum: ["2.7.4", "2.7.1", "2.6.6", "2.6.4"]
     description: |
-      OpenBao version. 2.7 is current, 2.6 is the previous line. Upgrades
-      migrate storage on start; do not downgrade.
+      OpenBao version. Upgrades migrate storage on start; do not downgrade.
 
 services:
   - name: openbao
